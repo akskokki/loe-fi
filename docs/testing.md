@@ -50,7 +50,7 @@ Run `npm run peer` on one machine and `npm run peer -- --join <its address>:7051
 
 | Command | What it does |
 |---|---|
-| `add kick`, `add ~/sounds/my cowbell.wav` | Add a track with a preset (kick, snare, hat, clap, tom) or a sample file |
+| `add kick`, `add ~/sounds/my_cowbell.wav` | Add a track with a preset (kick, snare, hat, clap, tom) or a sample file |
 | `t kick 1 5`, `t kick 1-4` | Toggle steps, counted from 1 |
 | `mute kick`, `unmute kick`, `del kick` | Change a track's status |
 | `play`, `stop`, `bpm 90`, `steps 8` | Playback and settings |
