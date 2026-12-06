@@ -6,7 +6,7 @@
 // commutative, associative and idempotent, so all nodes end up with the same state whatever order
 // STATE messages arrive in, and a lost message is covered by the next one.
 //
-// Differences from the design plan's figure (to agree on in the group):
+// Differences from the design plan's figure (also in docs/plan-differences.md):
 // - Tempo lives in `playback` together with the playhead position, under one stamp. A tempo change
 //   moves the position anchor, so the two must change together; as separate values, concurrent
 //   edits could combine one node's tempo with another node's anchor and make the playhead jump.
